@@ -1,0 +1,25 @@
+# Node.js
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# Java compiled files
+*.class
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.log
+
+# Private reports and credentials
+Reports/
+Reports_Source/
+*.docx
+*.pdf
