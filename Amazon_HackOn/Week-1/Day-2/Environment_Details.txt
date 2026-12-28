@@ -1,0 +1,16 @@
+﻿=== Amazon HackOn Week 1 Day 2 - Environment Details ===
+Verified on: 2026-12-28 21:36:09
+
+> code --version
+1.147.0
+8a14f0cc1b08d531eb83255ea3764ae22aa932b5
+x64
+
+> node --version
+v24.13.1
+
+> npm --version
+11.8.0
+
+> git --version
+git version 2.53.0.windows.1

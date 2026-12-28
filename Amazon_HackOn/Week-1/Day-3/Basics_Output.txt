@@ -1,0 +1,55 @@
+﻿=== 1. var, let, and const ===
+{
+  legacyVar: 'Function-scoped variable (var)',
+  mutableLet: 20,
+  constantPi: 3.14159
+}
+
+=== 2. Numbers ===
+Integer: 42 | Float: 8.75
+
+=== 3. Strings ===
+Student: THESANTH V | College: Bannari Amman Institute of Technology
+Uppercase: THESANTH V | Length: 10
+
+=== 4. Boolean ===
+isJavaScriptFun: true | hasErrors: false
+
+=== 5. Undefined and null ===
+notAssigned: undefined | emptyValue: null
+
+=== 6. typeof Operator ===
+typeof integerNum: number
+typeof studentName: string
+typeof isJavaScriptFun: boolean
+typeof notAssigned: undefined
+typeof emptyValue: object (historic JS quirk)
+
+=== 7. Type Conversion ===
+Number('100'): 100 number
+String(250): 250 string
+Boolean(1): true boolean
+
+=== 8. Arithmetic Operators ===
+a = 15, b = 4
+a + b = 19
+a - b = 11
+a * b = 60
+a / b = 3.75
+a % b = 3
+a ** b = 50625
+
+=== 9. Comparison Operators ===
+10 == '10': true
+10 === '10': false
+10 !== '10': true
+15 > 4: true
+15 <= 10: false
+
+=== 10. Logical Operators ===
+hasNode && hasGit: true
+hasNode || isOffline: true
+!isOffline: true
+
+=== 11 & 12. Console Output & Node.js readline Input ===
+Enter your favorite language: Great choice! You entered: JavaScript

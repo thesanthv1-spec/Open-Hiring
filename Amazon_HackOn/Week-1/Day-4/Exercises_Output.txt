@@ -1,0 +1,52 @@
+﻿>>> node 01_PositiveNegative.js
+=== 01. Positive, Negative, or Zero ===
+Input: 25 -> 25 is Positive
+Input: -14 -> -14 is Negative
+Input: 0 -> 0 is Zero
+Input: 3.14 -> 3.14 is Positive
+Input: -0.5 -> -0.5 is Negative
+
+>>> node 02_LeapYear.js
+=== 02. Leap Year Checker ===
+Input: 2024 -> 2024 is a Leap Year
+Input: 2023 -> 2023 is NOT a Leap Year
+Input: 2000 -> 2000 is a Leap Year
+Input: 1900 -> 1900 is NOT a Leap Year
+Input: 2026 -> 2026 is NOT a Leap Year
+Input: -4 -> Invalid year (must be > 0)
+
+>>> node 03_MultiplicationTable.js
+=== 03. Multiplication Table ===
+--- Multiplication Table of 7 ---
+7 x 1 = 7
+7 x 2 = 14
+7 x 3 = 21
+7 x 4 = 28
+7 x 5 = 35
+7 x 6 = 42
+7 x 7 = 49
+7 x 8 = 56
+7 x 9 = 63
+7 x 10 = 70
+--- Multiplication Table of 0 ---
+0 x 1 = 0
+0 x 2 = 0
+0 x 3 = 0
+0 x 4 = 0
+0 x 5 = 0
+
+>>> node 04_SumOfDigits.js
+=== 04. Sum of Digits ===
+Input: 12345 -> Sum of digits: 15
+Input: 907 -> Sum of digits: 16
+Input: 0 -> Sum of digits: 0
+Input: -456 -> Sum of digits: 15
+
+>>> node 05_ReverseNumber.js
+=== 05. Reverse Number ===
+Input: 1234 -> Reversed: 4321
+Input: 500 -> Reversed: 5
+Input: 7 -> Reversed: 7
+Input: 0 -> Reversed: 0
+Input: -892 -> Reversed: -298
+
