@@ -1,0 +1,32 @@
+﻿=== 1-9. Java Structure, Variables & Data Types ===
+Student: THESANTH V
+Year (int): 2
+CGPA (double): 8.75
+Pi (float): 3.14
+Grade (char): A
+Active (boolean): true
+
+=== 10. Type Casting ===
+Widened int to double: 24.0
+Narrowed double to int: 96
+
+=== 13. Arithmetic Operators ===
+a + b = 19
+a - b = 11
+a * b = 60
+a / b = 3
+a % b = 3
+
+=== 14. Comparison Operators ===
+a == b: false
+a != b: true
+a > b: true
+a <= 15: true
+
+=== 15. Logical Operators ===
+hasJava && hasGit: true
+hasJava || hasBug: true
+!hasBug: true
+
+=== 11 & 12. Scanner Input & System.out.println ===
+Enter your favorite topic: You entered: Java OOP

@@ -1,0 +1,46 @@
+﻿>>> java GradeCalculator
+=== Grade Calculator ===
+Marks: 95 -> Grade: O (Outstanding)
+Marks: 84 -> Grade: A+ (Excellent)
+Marks: 72 -> Grade: A (Very Good)
+Marks: 65 -> Grade: B+ (Good)
+Marks: 50 -> Grade: B (Average)
+Marks: 38 -> Grade: F (Needs Improvement)
+Marks: -5 -> Grade: Invalid marks (must be 0-100)
+Marks: 105 -> Grade: Invalid marks (must be 0-100)
+
+>>> java PalindromeNumber
+=== Palindrome Number Checker ===
+Input: 121 -> Palindrome
+Input: 12321 -> Palindrome
+Input: 123 -> Not Palindrome
+Input: 0 -> Palindrome
+Input: 7 -> Palindrome
+Input: -121 -> Not Palindrome
+
+>>> java SumOfNaturalNumbers
+=== Sum of Natural Numbers ===
+N = 10 -> Sum = 55
+N = 1 -> Sum = 1
+N = 0 -> Sum = 0
+N = -5 -> Sum = 0
+N = 100 -> Sum = 5050
+
+>>> java ArmstrongNumber
+=== Armstrong Number Checker ===
+Input: 153 -> Armstrong
+Input: 370 -> Armstrong
+Input: 9474 -> Armstrong
+Input: 123 -> Not Armstrong
+Input: 0 -> Armstrong
+Input: 1 -> Armstrong
+Input: -153 -> Not Armstrong
+
+>>> java NumberPattern
+=== Number Pattern (5 rows) ===
+1 
+1 2 
+1 2 3 
+1 2 3 4 
+1 2 3 4 5 
+
